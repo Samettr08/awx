@@ -1,0 +1,9 @@
+#include <windows.h>
+
+1 24 "app.manifest"
+
+101 RCDATA "mks.dll"
+102 RCDATA "winva.dll"
+103 RCDATA "win.dll"
+104 RCDATA "kks.dll"
+105 RCDATA "hook.dll"
